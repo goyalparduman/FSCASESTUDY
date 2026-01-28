@@ -8,6 +8,10 @@ Currently, two official plugins are available:
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
 ## React Compiler
+<img width="1920" height="1080" alt="Screenshot 2026-01-28 100637" src="https://github.com/user-attachments/assets/179abe8d-2610-49fb-9e20-a556d26f6050" />
+<img width="1920" height="1032" alt="Screenshot 2026-01-28 100652" src="https://github.com/user-attachments/assets/7b34e292-d060-4f44-bd6b-6f3180eefb78" />
+
+
 
 The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
